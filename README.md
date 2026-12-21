@@ -1,21 +1,43 @@
+<a href="https://diskwise.app/?ref=github">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.webp">
+    <img src=".github/assets/banner-light.webp" alt="Diskwise for Mac: free up your Mac without breaking anything. Scan free, fix it for $24, once." width="100%">
+  </picture>
+</a>
+
 # Diskwise
 
 Diskwise is a Mac app that finds what fills your disk and clears what is safe to clear: old caches, build folders, leftovers from deleted apps, old installers and more. It sits in your menu bar with your free space, and it can clean on its own when space runs low.
 
-**Get it at [diskwise.app](https://diskwise.app/?ref=github).** The first full scan is free. After that it's $24 once, for up to 3 of your Macs, with every 1.x update included. No subscription.
+**[Download Diskwise at diskwise.app](https://diskwise.app/?ref=github).** The first full scan is free. After that it's $24 once, for up to 3 of your Macs, with every 1.x update included. No subscription.
 
-This repository holds the release notes and is the place to report a bug or ask for a feature. The app's code isn't here.
+<img src=".github/assets/tour.webp" alt="A short tour of Diskwise: Home shows how much space is free, Storage shows what fills the Mac, and Clean lists what is safe to clear" width="100%">
 
-## What it does
+## Clear what comes back on its own
 
-- **Clean** lists what is safe to clear and how much each item frees. Caches and build folders are deleted because they come back on their own. Everything else goes to the Trash.
-- **Storage** shows what fills your Mac, from apps and their data to photos, downloads and developer tools.
+**Clean** lists what is safe to clear and how much each item frees. Caches and build folders are deleted because they come back on their own. Everything else goes to the Trash.
+
+<img src=".github/assets/clean.webp" alt="The Clean screen in Diskwise, with the Chrome, npm and Swift package caches ticked and a button that frees 9.6 GB" width="100%">
+
+## See what fills your Mac
+
+**Storage** shows where the space goes, from apps and their data to photos, downloads and developer tools.
+
+<img src=".github/assets/storage.webp" alt="The Storage screen in Diskwise, showing 228 GB used of 245 GB, split into app data, code projects, macOS, developer tools and more" width="100%">
+
+## Find the apps you no longer use
+
+**Apps** lists your apps by size and when you last opened them.
+
+<img src=".github/assets/apps.webp" alt="The Apps screen in Diskwise in light mode, with each app's size, its data and when it was last opened" width="100%">
+
+## Also in Diskwise
+
 - **Large Files** lists every file over 100 MB in your home folder, including packages such as the Photos library or a virtual machine.
-- **Apps** lists your apps by size and when you last opened them, so you can find the ones you no longer use.
 - **Ports** shows the dev servers running on your Mac and the ports they hold.
 - **Auto clean** steps in when free space runs low. It only takes what costs nothing to lose, and everything else waits until you review it.
 
-Read more, with screenshots, at [diskwise.app](https://diskwise.app/?ref=github). There are also free guides to freeing up space on a Mac at [diskwise.app/guides](https://diskwise.app/guides?ref=github).
+There are also free guides to freeing up space on a Mac at [diskwise.app/guides](https://diskwise.app/guides?ref=github).
 
 ## Requirements
 
@@ -38,4 +60,4 @@ Diskwise from [diskwise.app](https://diskwise.app/?ref=github) is its own Mac ap
 
 ## Help
 
-[Open an issue](../../issues/new) for a bug or an idea, or email support@diskwise.app.
+[Open an issue](../../issues/new) for a bug or an idea, or email support@diskwise.app. This repository holds the release notes and is the place to report a bug or ask for a feature. The app's code isn't here.
