@@ -1,0 +1,27 @@
+# Diskwise release notes
+
+Get the latest version at [diskwise.app](https://diskwise.app/?ref=github). From 1.3 on, Diskwise offers each update in its menu bar and installs it itself.
+
+## 1.8 (December 21, 2026)
+
+Calmer motion, matching controls, feedback from inside the app, and a simpler Storage card.
+
+## 1.7 (December 20, 2026)
+
+Apps and Large Files get their own screens, plus Settings with Send Feedback, smoother motion and a new icon.
+
+## 1.6 (December 19, 2026)
+
+A simpler Home and menu bar panel, and shortcut keys that show when you hold Command.
+
+## 1.5 (December 19, 2026)
+
+A new look with a sidebar, light mode and a new icon.
+
+## 1.4 (December 5, 2026)
+
+The menu bar can show how much of your Claude plan you've used.
+
+## 1.3 (December 4, 2026)
+
+Diskwise now updates itself: it checks diskwise.app once a day and offers each new version in its menu bar.
