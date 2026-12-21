@@ -11,7 +11,7 @@ Diskwise is a Mac app that finds what fills your disk and clears what is safe to
 
 **[Download Diskwise at diskwise.app](https://diskwise.app/?ref=github).** The first full scan is free. After that it's $24 once, for up to 3 of your Macs, with every 1.x update included. No subscription.
 
-<img src=".github/assets/tour.webp" alt="A short tour of Diskwise: Home shows how much space is free, Storage shows what fills the Mac, and Clean lists what is safe to clear" width="100%">
+<img src=".github/assets/diskwise-tour.webp" alt="A short tour of Diskwise: Home shows how much space is free, Storage shows what fills the Mac, and Clean lists what is safe to clear" width="100%">
 
 ## Clear what comes back on its own
 
