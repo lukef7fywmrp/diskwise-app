@@ -2,6 +2,10 @@
 
 Get the latest version at [diskwise.app](https://diskwise.app/?ref=github). From 1.3 on, Diskwise offers each update in its menu bar and installs it itself.
 
+## 1.8.1 (December 22, 2026)
+
+Your Claude plan numbers stay right when Claude is open in several windows, and old numbers stay out of the menu bar.
+
 ## 1.8 (December 21, 2026)
 
 Calmer motion, matching controls, feedback from inside the app, and a simpler Storage card.

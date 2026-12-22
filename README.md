@@ -17,7 +17,7 @@ Diskwise is a Mac app that finds what fills your disk and clears what is safe to
 
 **Clean** lists what is safe to clear and how much each item frees. Caches and build folders are deleted because they come back on their own. Everything else goes to the Trash.
 
-<img src=".github/assets/clean.webp" alt="The Clean screen in Diskwise, with the Chrome, npm and Swift package caches ticked and a button that frees 9.6 GB" width="100%">
+<img src=".github/assets/clean-1-8.webp" alt="The Clean screen in Diskwise, with old update files and unused caches ticked, the caches of open apps left alone, and a button that frees 7.0 GB" width="100%">
 
 ## See what fills your Mac
 
@@ -49,6 +49,7 @@ Diskwise updates itself from version 1.3 on. Full notes are in [CHANGELOG.md](CH
 
 | Version | Date | What's new |
 | --- | --- | --- |
+| 1.8.1 | Dec 22, 2026 | Your Claude plan numbers stay right when Claude is open in several windows, and old numbers stay out of the menu bar. |
 | 1.8 | Dec 21, 2026 | Calmer motion, matching controls, feedback from inside the app, and a simpler Storage card. |
 | 1.7 | Dec 20, 2026 | Apps and Large Files get their own screens, plus Settings with Send Feedback, smoother motion and a new icon. |
 | 1.6 | Dec 19, 2026 | A simpler Home and menu bar panel, and shortcut keys that show when you hold Command. |
