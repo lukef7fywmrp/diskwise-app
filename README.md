@@ -49,6 +49,7 @@ Diskwise updates itself from version 1.3 on. Full notes are in [CHANGELOG.md](CH
 
 | Version | Date | What's new |
 | --- | --- | --- |
+| 1.9 | Dec 23, 2026 | Optional sign-in keeps your settings in step across your Macs and shows your licence in one place. Ports is a calmer list, clicks answer faster, updates are easy to spot, big temporary folders show up in Clean, and the setup works on macOS 27.3. |
 | 1.8.1 | Dec 22, 2026 | Your Claude plan numbers stay right when Claude is open in several windows, and old numbers stay out of the menu bar. |
 | 1.8 | Dec 21, 2026 | Calmer motion, matching controls, feedback from inside the app, and a simpler Storage card. |
 | 1.7 | Dec 20, 2026 | Apps and Large Files get their own screens, plus Settings with Send Feedback, smoother motion and a new icon. |

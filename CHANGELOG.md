@@ -2,6 +2,12 @@
 
 Get the latest version at [diskwise.app](https://diskwise.app/?ref=github). From 1.3 on, Diskwise offers each update in its menu bar and installs it itself.
 
+## 1.9 (December 23, 2026)
+
+Optional sign-in keeps your settings in step across your Macs and shows your licence in one place. Ports is a calmer list, clicks answer faster, updates are easy to spot, big temporary folders show up in Clean, and the setup works on macOS 27.3.
+
+It also shares which features you use, never your files or their names. The first time the window opens Diskwise says so, with a button to turn it off, and the switch stays in Settings.
+
 ## 1.8.1 (December 22, 2026)
 
 Your Claude plan numbers stay right when Claude is open in several windows, and old numbers stay out of the menu bar.
