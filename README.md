@@ -1,7 +1,7 @@
 <a href="https://diskwise.app/?ref=github">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.webp">
-    <img src=".github/assets/banner-light.webp" alt="Diskwise for Mac: free up your Mac without breaking anything. Scan free, fix it for $24, once." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark-1-9-1.webp">
+    <img src=".github/assets/banner-light-1-9-1.webp" alt="Diskwise for Mac: free up your Mac without breaking anything. Scan free, fix it for $24, once." width="100%">
   </picture>
 </a>
 
@@ -11,7 +11,7 @@ Diskwise is a Mac app that finds what fills your disk and clears what is safe to
 
 **[Download Diskwise at diskwise.app](https://diskwise.app/?ref=github).** The first full scan is free. After that it's $24 once, for up to 3 of your Macs, with every 1.x update included. No subscription.
 
-<img src=".github/assets/diskwise-tour.webp" alt="A short tour of Diskwise: Home shows how much space is free, Storage shows what fills the Mac, and Clean lists what is safe to clear" width="100%">
+<img src=".github/assets/diskwise-tour-1-9-1.webp" alt="A short tour of Diskwise: Home shows how much space is free, Storage shows what fills the Mac, and Clean lists what is safe to clear" width="100%">
 
 ## Clear what comes back on its own
 
@@ -49,6 +49,7 @@ Diskwise updates itself from version 1.3 on. Full notes are in [CHANGELOG.md](CH
 
 | Version | Date | What's new |
 | --- | --- | --- |
+| 1.9.1 | Dec 24, 2026 | Lists and pop-ups open smoothly, every click counts the first time, temporary files are one short list in Clean, and Diskwise has a new icon. |
 | 1.9 | Dec 23, 2026 | Optional sign-in keeps your settings in step across your Macs and shows your licence in one place. Ports is a calmer list, clicks answer faster, updates are easy to spot, big temporary folders show up in Clean, and the setup works on macOS 27.3. |
 | 1.8.1 | Dec 22, 2026 | Your Claude plan numbers stay right when Claude is open in several windows, and old numbers stay out of the menu bar. |
 | 1.8 | Dec 21, 2026 | Calmer motion, matching controls, feedback from inside the app, and a simpler Storage card. |

@@ -2,6 +2,10 @@
 
 Get the latest version at [diskwise.app](https://diskwise.app/?ref=github). From 1.3 on, Diskwise offers each update in its menu bar and installs it itself.
 
+## 1.9.1 (December 24, 2026)
+
+Lists and pop-ups open smoothly, every click counts the first time, temporary files are one short list in Clean, and Diskwise has a new icon.
+
 ## 1.9 (December 23, 2026)
 
 Optional sign-in keeps your settings in step across your Macs and shows your licence in one place. Ports is a calmer list, clicks answer faster, updates are easy to spot, big temporary folders show up in Clean, and the setup works on macOS 27.3.
