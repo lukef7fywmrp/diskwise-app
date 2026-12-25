@@ -37,7 +37,14 @@ Diskwise is a Mac app that finds what fills your disk and clears what is safe to
 - **Ports** shows the dev servers running on your Mac and the ports they hold.
 - **Auto clean** steps in when free space runs low. It only takes what costs nothing to lose, and everything else waits until you review it.
 
-There are also free guides to freeing up space on a Mac at [diskwise.app/guides](https://diskwise.app/guides?ref=github).
+There are also free guides to freeing up space on a Mac at [diskwise.app/guides](https://diskwise.app/guides?ref=github). Some to start with:
+
+- [Is it safe to delete Install macOS, and how big is it?](https://diskwise.app/guides/delete-macos-installers?ref=github)
+- [Why is System Data so high?](https://diskwise.app/guides/system-data?ref=github)
+- [Delete Messages attachments](https://diskwise.app/guides/messages-attachments-mac?ref=github)
+- [Shrink Docker.raw](https://diskwise.app/guides/docker-disk-space?ref=github)
+- [Kill the process on a port](https://diskwise.app/guides/kill-process-on-port?ref=github)
+- [Free up the space Chrome takes](https://diskwise.app/guides/chrome-storage-mac?ref=github)
 
 ## Requirements
 
