@@ -45,6 +45,8 @@ There are also free guides to freeing up space on a Mac at [diskwise.app/guides]
 - [Shrink Docker.raw](https://diskwise.app/guides/docker-disk-space?ref=github)
 - [Kill the process on a port](https://diskwise.app/guides/kill-process-on-port?ref=github)
 - [Free up the space Chrome takes](https://diskwise.app/guides/chrome-storage-mac?ref=github)
+- [mediaanalysisd taking up storage](https://diskwise.app/guides/mediaanalysisd?ref=github)
+- [Clear the Lightroom cache](https://diskwise.app/guides/lightroom-cache-mac?ref=github)
 
 ## Requirements
 
