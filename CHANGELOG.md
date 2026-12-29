@@ -2,6 +2,10 @@
 
 Get the latest version at [diskwise.app](https://diskwise.app/?ref=github). From 1.3 on, Diskwise offers each update in its menu bar and installs it itself.
 
+## 1.9.2 (December 29, 2026)
+
+When space runs low, Home starts with what fills your Mac, biggest first. Temporary files carry the name of the app that left them, and a notification takes you straight to the biggest thing.
+
 ## 1.9.1 (December 24, 2026)
 
 Lists and pop-ups open smoothly, every click counts the first time, temporary files are one short list in Clean, and Diskwise has a new icon.

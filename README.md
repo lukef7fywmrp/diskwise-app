@@ -56,6 +56,7 @@ Diskwise updates itself from version 1.3 on. Full notes are in [CHANGELOG.md](CH
 
 | Version | Date | What's new |
 | --- | --- | --- |
+| 1.9.2 | Dec 29, 2026 | When space runs low, Home starts with what fills your Mac, biggest first. Temporary files carry the name of the app that left them, and a notification takes you straight to the biggest thing. |
 | 1.9.1 | Dec 24, 2026 | Lists and pop-ups open smoothly, every click counts the first time, temporary files are one short list in Clean, and Diskwise has a new icon. |
 | 1.9 | Dec 23, 2026 | Optional sign-in keeps your settings in step across your Macs and shows your licence in one place. Ports is a calmer list, clicks answer faster, updates are easy to spot, big temporary folders show up in Clean, and the setup works on macOS 27.3. |
 | 1.8.1 | Dec 22, 2026 | Your Claude plan numbers stay right when Claude is open in several windows, and old numbers stay out of the menu bar. |
