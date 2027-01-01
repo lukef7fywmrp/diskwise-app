@@ -47,6 +47,7 @@ There are also free guides to freeing up space on a Mac at [diskwise.app/guides]
 - [Free up the space Chrome takes](https://diskwise.app/guides/chrome-storage-mac?ref=github)
 - [mediaanalysisd taking up storage](https://diskwise.app/guides/mediaanalysisd?ref=github)
 - [Clear the Lightroom cache](https://diskwise.app/guides/lightroom-cache-mac?ref=github)
+- [Delete the aerial wallpaper videos](https://diskwise.app/guides/mac-aerial-wallpapers-storage?ref=github)
 
 ## Requirements
 
@@ -58,6 +59,7 @@ Diskwise updates itself from version 1.3 on. Full notes are in [CHANGELOG.md](CH
 
 | Version | Date | What's new |
 | --- | --- | --- |
+| 1.9.6 | Jan 1, 2027 | Diskwise clears old build files and replaced copies of iPhone apps by itself. When space runs low it names the biggest thing, down to the app or dev server whose memory fills your disk. |
 | 1.9.2 | Dec 29, 2026 | When space runs low, Home starts with what fills your Mac, biggest first. Temporary files carry the name of the app that left them, and a notification takes you straight to the biggest thing. |
 | 1.9.1 | Dec 24, 2026 | Lists and pop-ups open smoothly, every click counts the first time, temporary files are one short list in Clean, and Diskwise has a new icon. |
 | 1.9 | Dec 23, 2026 | Optional sign-in keeps your settings in step across your Macs and shows your licence in one place. Ports is a calmer list, clicks answer faster, updates are easy to spot, big temporary folders show up in Clean, and the setup works on macOS 27.3. |
@@ -66,6 +68,11 @@ Diskwise updates itself from version 1.3 on. Full notes are in [CHANGELOG.md](CH
 | 1.7 | Dec 20, 2026 | Apps and Large Files get their own screens, plus Settings with Send Feedback, smoother motion and a new icon. |
 | 1.6 | Dec 19, 2026 | A simpler Home and menu bar panel, and shortcut keys that show when you hold Command. |
 | 1.5 | Dec 19, 2026 | A new look with a sidebar, light mode and a new icon. |
+
+## Our other Mac apps
+
+- Papervale, our live wallpapers for Mac, has its download here. See it at [diskwise.app/papervale](https://diskwise.app/papervale?ref=github).
+- Shrinkvale, our app that shrinks and converts files, is downloaded from here too. See it at [diskwise.app/shrinkvale](https://diskwise.app/shrinkvale?ref=github).
 
 ## Not the open-source DiskWise
 
